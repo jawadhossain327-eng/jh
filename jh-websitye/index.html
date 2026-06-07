@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset=UTF-8>
+    <link rel="stylesheet" href="style.css">
+    <title>
+my project
+    </title>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="j2.css">
+  
+</head>
+
+<body>
+    
+    <!--Header Part Start-->
+    
+  <div class="logo;">
+    jawad websites
+</div>
+
+
+
+<!--Form Start-->
+<form onsubmit="return loginCheck()">
+
+<div class="form1">
+    <form action="#" method="get">
+        Email: <br>
+        <input type="email" name="username" id="email"> <br>
+        Password: <br>
+        <input type="password" name="password" id="pass">
+        <br>
+        <input type="reset" value="Reset" class="btn">
+        <input type="submit" value="Log In" class="btn">
+    </form>
+
+</div>
+
+
+
+</form>
+
+
+
+
+
+
+<!--Form Ends-->>
+
+<!--Footer Part Start-->
+
+<footer>
+    <div class="name">
+         <h2 style="font-style: italic;">Jawad Hossain</h2>
+    </div>
+    <div class="text">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat pariatur a atque ipsam delectus suscipit 
+            molestias ea tempore commodi maxime, ex modi recusandae nemo quis corporis nobis non, quam placeat.
+        </p>
+    </div>
+    <div class="icon">
+       <a href="https://www.facebook.com/jawad.hossain.419916" target="_blank""> <i class="fab- fab fa-facebook"></i></a>
+         <a href="https://wa.me/8801886251201"><i class="fab- fab fab fa-whatsapp"></i></a>
+        <i class="fab- fab fab fa-linkedin"></i>
+       <a href="https://www.instagram.com/jwd._h._25"><i class="fab- fab fab fa-instagram"></i></a>
+    </div>
+    <div> copyright:<a href="https://mail.google.com/mail/u/2/#inbox">jawadhossain327@gmail.com</div></a>
+</footer>
+<br> <br>
+<!--Footer Part End-->
+<script>
+function loginCheck() {
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("pass").value;
+
+    if (email.trim() === "") {
+        alert("Please enter your email.");
+        return false;
+    }
+
+    let strongPass = /^(?=.*[A-Z])(?=.*[0-9]).{6,}$/;
+
+    if (!strongPass.test(password)) {
+        alert("Please enter a strong password. Example: 1234A6");
+        return false;
+    }
+
+    window.location.href = "j2.html";
+    return false;
+    
+}
+</script>
+
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    
+}
+
+body{
+    background:black;
+    color:white;
+    min-height:100vh;
+}
+
+
+.logo{
+    text-align: center;
+    width: 20000px;
+}
+
+/* Form */
+
+.form1{
+    background:black;
+    color:white;
+    text-align:center;
+    font-size:38px;
+
+    width:fit-content;
+    margin:30px auto;
+
+    padding:30px 80px;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 0 40px rgba(255,0,0,.4),
+    0 0 80px rgba(255,0,0,.2);
+}
+
+.form1 input{
+    padding:10px 60px;
+    border-radius:50px;
+    border:none;
+}
+
+.btn{
+    height:40px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    width: 10;
+    padding-top:90px ;
+    padding-bottom: ;
+    text-align: center;
+    justify-items: center;
+    align-items: center;
+    
+}
+h2{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.text p{
+    max-width:1000px;
+    margin:auto;
+}
+
+.icon{
+    
+
+}
+
+.icon i{
+    font-size:35px;
+    margin: 0 10px;
+    padding-left: 3px;
+    
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+}
+
+/* Tablet */
+
+@media screen and (max-width:1024px){
+
+    .navbar ul li{
+        width:100px;
+    }
+
+    .logo{
+        font-size:28px;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width:768px){
+
+    header{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .logo{
+        width:90%;
+        text-align:center;
+        margin:10px auto;
+        font-size:25px;
+    }
+
+    .navbar{
+        width:100%;
+    }
+
+    .navbar ul li{
+        width:100%;
+        float:none;
+    }
+
+    .navbar ul ul{
+        position:static;
+    }
+
+    .form1{
+        width:90%;
+        padding:20px;
+        font-size:28px;
+    }
+
+    .form1 input{
+        width:90%;
+        padding:10px;
+    }
+
+    .name h2{
+        font-size:28px;
+    }
+
+    .icon i{
+        font-size:30px;
+    }
+}
+</style>
+</body>
+
+    
+
+</html>
